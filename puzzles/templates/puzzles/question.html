@@ -1,0 +1,16 @@
+{% extends "puzzles/base.html" %}
+{% block content %}
+  <h1>Question {{ q.order }}</h1>
+
+  <img class="puzzle" src="{{ q.image.url }}" alt="Puzzle">
+
+  {% for message in messages %}
+    <p class="msg {{ message.tags }}">{{ message }}</p>
+  {% endfor %}
+
+  <form method="post">
+    {% csrf_token %}
+    <input type="number" name="answer" placeholder="Your answer" required autofocus>
+    <button type="submit">Submit</button>
+  </form>
+{% endblock %}

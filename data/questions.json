@@ -1,0 +1,322 @@
+[
+ {
+  "order": 1,
+  "code": "Q001",
+  "category": "Number Pyramid",
+  "difficulty": "Easy",
+  "image": "puzzles/q001.svg",
+  "correct_answer": 9
+ },
+ {
+  "order": 2,
+  "code": "Q002",
+  "category": "Number Triangle",
+  "difficulty": "Easy",
+  "image": "puzzles/q002.svg",
+  "correct_answer": 34
+ },
+ {
+  "order": 3,
+  "code": "Q003",
+  "category": "Number Sequence",
+  "difficulty": "Easy",
+  "image": "puzzles/q003.svg",
+  "correct_answer": 76
+ },
+ {
+  "order": 4,
+  "code": "Q004",
+  "category": "Number Grid",
+  "difficulty": "Easy",
+  "image": "puzzles/q004.svg",
+  "correct_answer": 8
+ },
+ {
+  "order": 5,
+  "code": "Q006",
+  "category": "Cross Puzzle",
+  "difficulty": "Easy",
+  "image": "puzzles/q006.svg",
+  "correct_answer": 6
+ },
+ {
+  "order": 6,
+  "code": "Q009",
+  "category": "Number Boxes",
+  "difficulty": "Easy",
+  "image": "puzzles/q009.svg",
+  "correct_answer": 19
+ },
+ {
+  "order": 7,
+  "code": "Q013",
+  "category": "Number Pyramid",
+  "difficulty": "Medium",
+  "image": "puzzles/q013.svg",
+  "correct_answer": 16
+ },
+ {
+  "order": 8,
+  "code": "Q015",
+  "category": "Number Diamond",
+  "difficulty": "Medium",
+  "image": "puzzles/q015.svg",
+  "correct_answer": 27
+ },
+ {
+  "order": 9,
+  "code": "Q016",
+  "category": "Number Wheel",
+  "difficulty": "Medium",
+  "image": "puzzles/q016.svg",
+  "correct_answer": 26
+ },
+ {
+  "order": 10,
+  "code": "Q017",
+  "category": "Number Grid (columns)",
+  "difficulty": "Medium",
+  "image": "puzzles/q017.svg",
+  "correct_answer": 33
+ },
+ {
+  "order": 11,
+  "code": "Q018",
+  "category": "Shape Equations",
+  "difficulty": "Medium",
+  "image": "puzzles/q018.svg",
+  "correct_answer": 11
+ },
+ {
+  "order": 12,
+  "code": "Q024",
+  "category": "Shape Sequence",
+  "difficulty": "Medium",
+  "image": "puzzles/q024.svg",
+  "correct_answer": 12
+ },
+ {
+  "order": 13,
+  "code": "Q025",
+  "category": "Number Sequence",
+  "difficulty": "Medium",
+  "image": "puzzles/q025.svg",
+  "correct_answer": 37
+ },
+ {
+  "order": 14,
+  "code": "Q026",
+  "category": "Cross Puzzle",
+  "difficulty": "Medium",
+  "image": "puzzles/q026.svg",
+  "correct_answer": 5
+ },
+ {
+  "order": 15,
+  "code": "Q028",
+  "category": "Number Triangle",
+  "difficulty": "Medium",
+  "image": "puzzles/q028.svg",
+  "correct_answer": 30
+ },
+ {
+  "order": 16,
+  "code": "Q030",
+  "category": "Number Grid",
+  "difficulty": "Medium",
+  "image": "puzzles/q030.svg",
+  "correct_answer": 12
+ },
+ {
+  "order": 17,
+  "code": "Q032",
+  "category": "Number Circle",
+  "difficulty": "Medium",
+  "image": "puzzles/q032.svg",
+  "correct_answer": 10
+ },
+ {
+  "order": 18,
+  "code": "Q033",
+  "category": "Number Boxes",
+  "difficulty": "Medium",
+  "image": "puzzles/q033.svg",
+  "correct_answer": 20
+ },
+ {
+  "order": 19,
+  "code": "Q036",
+  "category": "Product Pyramid",
+  "difficulty": "Medium",
+  "image": "puzzles/q036.svg",
+  "correct_answer": 72
+ },
+ {
+  "order": 20,
+  "code": "Q038",
+  "category": "Number Grid (averages)",
+  "difficulty": "Medium",
+  "image": "puzzles/q038.svg",
+  "correct_answer": 12
+ },
+ {
+  "order": 21,
+  "code": "Q039",
+  "category": "Number Sequence",
+  "difficulty": "Medium",
+  "image": "puzzles/q039.svg",
+  "correct_answer": 18
+ },
+ {
+  "order": 22,
+  "code": "Q047",
+  "category": "Number Sequence",
+  "difficulty": "Medium",
+  "image": "puzzles/q047.svg",
+  "correct_answer": 35
+ },
+ {
+  "order": 23,
+  "code": "Q048",
+  "category": "Number Grid (columns)",
+  "difficulty": "Medium",
+  "image": "puzzles/q048.svg",
+  "correct_answer": 8
+ },
+ {
+  "order": 24,
+  "code": "Q050",
+  "category": "Number Pyramid",
+  "difficulty": "Medium",
+  "image": "puzzles/q050.svg",
+  "correct_answer": 3
+ },
+ {
+  "order": 25,
+  "code": "Q052",
+  "category": "Dot Pattern",
+  "difficulty": "Medium",
+  "image": "puzzles/q052.svg",
+  "correct_answer": 15
+ },
+ {
+  "order": 26,
+  "code": "Q059",
+  "category": "Number Grid (rows)",
+  "difficulty": "Hard",
+  "image": "puzzles/q059.svg",
+  "correct_answer": 16
+ },
+ {
+  "order": 27,
+  "code": "Q060",
+  "category": "Number Pyramid",
+  "difficulty": "Hard",
+  "image": "puzzles/q060.svg",
+  "correct_answer": 5
+ },
+ {
+  "order": 28,
+  "code": "Q063",
+  "category": "Number Grid 4x4",
+  "difficulty": "Hard",
+  "image": "puzzles/q063.svg",
+  "correct_answer": 15
+ },
+ {
+  "order": 29,
+  "code": "Q065",
+  "category": "Number Diamond",
+  "difficulty": "Hard",
+  "image": "puzzles/q065.svg",
+  "correct_answer": 81
+ },
+ {
+  "order": 30,
+  "code": "Q072",
+  "category": "Shape Equations",
+  "difficulty": "Hard",
+  "image": "puzzles/q072.svg",
+  "correct_answer": 10
+ },
+ {
+  "order": 31,
+  "code": "Q076",
+  "category": "Number Grid (rows)",
+  "difficulty": "Hard",
+  "image": "puzzles/q076.svg",
+  "correct_answer": 7
+ },
+ {
+  "order": 32,
+  "code": "Q078",
+  "category": "Number Boxes",
+  "difficulty": "Hard",
+  "image": "puzzles/q078.svg",
+  "correct_answer": 24
+ },
+ {
+  "order": 33,
+  "code": "Q080",
+  "category": "Subtraction Pyramid",
+  "difficulty": "Hard",
+  "image": "puzzles/q080.svg",
+  "correct_answer": 4
+ },
+ {
+  "order": 34,
+  "code": "Q082",
+  "category": "Number Triangle",
+  "difficulty": "Hard",
+  "image": "puzzles/q082.svg",
+  "correct_answer": 30
+ },
+ {
+  "order": 35,
+  "code": "Q083",
+  "category": "Number Sequence",
+  "difficulty": "Hard",
+  "image": "puzzles/q083.svg",
+  "correct_answer": 602
+ },
+ {
+  "order": 36,
+  "code": "Q084",
+  "category": "Number Grid (rows)",
+  "difficulty": "Hard",
+  "image": "puzzles/q084.svg",
+  "correct_answer": 8
+ },
+ {
+  "order": 37,
+  "code": "Q086",
+  "category": "Number Circle Sequence",
+  "difficulty": "Hard",
+  "image": "puzzles/q086.svg",
+  "correct_answer": 677
+ },
+ {
+  "order": 38,
+  "code": "Q093",
+  "category": "Number Grid (rows)",
+  "difficulty": "Hard",
+  "image": "puzzles/q093.svg",
+  "correct_answer": 5
+ },
+ {
+  "order": 39,
+  "code": "Q096",
+  "category": "Number Sequence",
+  "difficulty": "Hard",
+  "image": "puzzles/q096.svg",
+  "correct_answer": 58
+ },
+ {
+  "order": 40,
+  "code": "Q098",
+  "category": "Number Sequence",
+  "difficulty": "Hard",
+  "image": "puzzles/q098.svg",
+  "correct_answer": -320
+ }
+]

@@ -1,0 +1,10 @@
+{% extends "puzzles/base.html" %}
+{% block content %}
+  {% if empty %}
+    <h1>No questions yet</h1>
+    <p>Add puzzle images and run: python manage.py load_questions</p>
+  {% else %}
+    <h1>Well done!</h1>
+    <p class="msg success">You solved all the puzzles.</p>
+  {% endif %}
+{% endblock %}
